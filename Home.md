@@ -55,4 +55,4 @@ If you do not have a compiled version of the program you need the MatLab softwar
 is C:\Python32 (default). Like the directory suggests I developed the program, using [python 3.2](https://www.python.org/downloads/release/python-326/). In addition you need to install [scipy](https://www.scipy.org/) and [numpy](http://www.numpy.org/). 
 After downloading the files you need to create a folder named Pythonscripts in your MatLab working directory and put all the .py files in there (Or you just change this in the
 MatLab code). Make sure you are privileged to create new folders in your MatLab working directory, because a folder named temp will be created, which is used by the program to store some .mat files. Now open the
-newMainForm.m file and run it. It should show you an evaluation of the default xmls.   
+newMainForm.m file and run it. After you chose two .ctr files the GUI should show an evaluation of them.   
