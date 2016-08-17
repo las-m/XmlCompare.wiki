@@ -25,7 +25,7 @@ name of the channel. If a channel name contains an empty space or a special char
 When a name is clicked on in the listbox that contains the diverging channels three plots are created. For each .ctr there is a plot which represent the channels signal (y-axis), which is plotted against the time (x-axis, in ms). 
 Whenever a digital channel is turned off the signal has the value 0 and if the channel is turned on the signal has the value 1. 
 For analog channels the actual signals, defined by the formulas, are plotted. The third Plot takes a value, defined by the user, if the channel data diverges and is zero if the data matches. 
-The solid line represents the data of the file called Xml1 in the program, the dotted ine the data of what is called xml2 and the dashed line is the plot that indicates that the data diverges.
+The solid line represents the data of the file called Xml1 in the program, the dotted line the data of what is called xml2 and the dashed line is the plot that indicates that the data diverges.
 ###Legend
 A Legend is created automatically in the upper right corner, when a plot is created.
 ###Delete all plots button
